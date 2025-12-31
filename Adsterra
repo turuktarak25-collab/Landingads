@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Exclusive Offer</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Anti redirect preview -->
+  <meta name="robots" content="noindex, nofollow">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+    }
+    .box {
+      background: #111827;
+      padding: 30px;
+      border-radius: 12px;
+      text-align: center;
+      max-width: 350px;
+      box-shadow: 0 0 25px rgba(0,0,0,0.4);
+    }
+    h1 {
+      font-size: 22px;
+      margin-bottom: 15px;
+    }
+    p {
+      font-size: 15px;
+      color: #cbd5e1;
+    }
+    a.btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 14px 25px;
+      background: #22c55e;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+    a.btn:hover {
+      background: #16a34a;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Limited Access</h1>
+    <p>Only today, selected users can continue.</p>
+    <a class="btn" href="https://www.effectivegatecpm.com/nmm7d855?key=773057986f7dc895c1acdf007c02af64">
+      Continue
+    </a>
+  </div>
+
+</body>
+</html>
